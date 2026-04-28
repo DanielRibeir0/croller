@@ -1,0 +1,11 @@
+{
+  "name": "croller",
+  "version": "1.0.0",
+  "description": "Servidor Node local para calcular trade-ups de skins CS via SteamWebAPI",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Croller Scanner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=DM+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/public/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <p class="eyebrow">Scanner automatico de trade up CS2</p>
+        <h1>O robo monitora colecoes sozinho e avisa quando aparecer profit.</h1>
+        <div class="actions">
+          <button id="startButton" class="button button-primary">Iniciar busca automatica</button>
+          <button id="stopButton" class="button button-secondary">Parar busca</button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Status</h2>
+        <div id="statusArea" class="status-grid"></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Alertas recentes</h2>
+          <span class="updated-at">Novas oportunidades aparecem aqui sem popup.</span>
+        </div>
+        <div id="alertsArea" class="alerts-area">
+          <article class="alert-card alert-card-empty">
+            Nenhum alerta novo por enquanto.
+          </article>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Oportunidades encontradas</h2>
+          <span id="updatedAt" class="updated-at">Aguardando atualizacao...</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Colecao</th>
+                <th>Wear</th>
+                <th>Custo</th>
+                <th>Lucro esperado</th>
+                <th>ROI</th>
+                <th>Chance de profit</th>
+                <th>Entradas</th>
+                <th>Saidas</th>
+              </tr>
+            </thead>
+            <tbody id="opportunitiesBody">
+              <tr>
+                <td colspan="8" class="empty">Nenhuma oportunidade carregada ainda.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="/public/app.js"></script>
+  </body>
+  </html>
